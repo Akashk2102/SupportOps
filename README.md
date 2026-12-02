@@ -162,3 +162,9 @@ LLM_PROVIDER=gemini GEMINI_API_KEY=AIza... LLM_MODEL=gemini-2.0-flash docker com
 ```bash
 backend\.venv\Scripts\python.exe -m pytest backend/tests -v
 ```
+
+---
+
+## 7. License
+
+This project is licensed under the [MIT License](LICENSE).
